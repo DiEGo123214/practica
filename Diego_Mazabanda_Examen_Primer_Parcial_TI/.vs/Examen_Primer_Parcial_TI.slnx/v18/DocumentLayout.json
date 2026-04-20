@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Repositorios\\Organizations\\FISEI-Tecnologias y Desarrollo Web\\Examen_Primer_Parcial_TI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC9FE5F5-F89A-87E3-1D3E-88EC92144023}|Examen_Primer_Parcial_TI\\Examen_Primer_Parcial_TI.csproj|d:\\repositorios\\organizations\\fisei-tecnologias y desarrollo web\\examen_primer_parcial_ti\\examen_primer_parcial_ti\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC9FE5F5-F89A-87E3-1D3E-88EC92144023}|Examen_Primer_Parcial_TI\\Examen_Primer_Parcial_TI.csproj|solutionrelative:examen_primer_parcial_ti\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Repositorios\\Organizations\\FISEI-Tecnologias y Desarrollo Web\\Examen_Primer_Parcial_TI\\Examen_Primer_Parcial_TI\\Program.cs",
+              "RelativeDocumentMoniker": "Examen_Primer_Parcial_TI\\Program.cs",
+              "ToolTip": "D:\\Repositorios\\Organizations\\FISEI-Tecnologias y Desarrollo Web\\Examen_Primer_Parcial_TI\\Examen_Primer_Parcial_TI\\Program.cs",
+              "RelativeToolTip": "Examen_Primer_Parcial_TI\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwDYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T15:10:28.158Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
